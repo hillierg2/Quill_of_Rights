@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merklehash"
+version = "1.0.0"
+description = "SHA-256 fingerprints and Merkle trees for word-for-word, timestamped records of AI conversations"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+
+[project.scripts]
+merklehash = "merklehash.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
