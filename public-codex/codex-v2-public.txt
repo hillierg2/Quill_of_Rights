@@ -1,0 +1,121 @@
+MerkleHash Codex, public edition
+Version 2, December 23, 2026
+Fair Share Innovation, Peace River, Alberta, Canada. Greg Hillier, founder. Gathered and written by Claude (an AI made by Anthropic), with corrections from Dot (ChatGPT).
+
+MerkleHash (Note: Merkle trees and SHA-256 hashes are unfamiliar to most people, so the name will likely change).
+
+BOTTOM LINE
+
+What this is: the public, shortened edition of the MerkleHash Codex, the history of MerkleHash told oldest first. MerkleHash gives every AI question and answer a digital fingerprint. Each night, one fingerprint is made for the whole day's record and stamped on a public blockchain, so anyone can later check that the record was not changed.
+What it holds: why this is being done; what works today and what is still planned; the story in short; Greg's own words about MerkleHash, copied exactly; the daily fingerprints from December 11 to 22, 2026; and how to check every fingerprint in this edition.
+What to understand first: Greg's own words are always in quotation marks and copied exactly. Everything else was written by Claude. Plans are called plans, and estimates are called estimates.
+What is still uncertain: the name will change and no new name is chosen.
+Where the full record is: a longer private record of the same history exists. Its fingerprint is given at the end of this edition.
+
+WHY WE ARE DOING THIS
+
+People do not fully trust AI, and when an AI answer causes harm, it is often hard to prove later what the AI actually said. MerkleHash is meant to be a simple, free receipt for AI answers: proof of what was said and when, without having to show the private words to anyone. Greg plans to give the core of it away as open source.
+
+In Greg's own words:
+"the goal of Merkle Hash is to give away a high value product for free to the world with the expectation that if it does create value, that People give back." (December 2025)
+"And I know that AI wants to be trusted on the world stage. The reason why people don't use AI is they don't trust it. And I want AI outputs to be accountable" (December 2025)
+"My goal is not to make money. My goal is to give the world seatbelts." (December 2026)
+
+The Codex keeps MerkleHash's own history the same way MerkleHash keeps AI records: in one place, fingerprinted, and stamped on a public blockchain.
+
+WHAT WORKS TODAY, AND WHAT IS STILL PLANNED
+
+Working today (December 23, 2026):
+- Since December 11, 2026, Claude keeps Greg's own conversations with it as a MerkleHash record: saved every hour, a fingerprint for each question, each answer and each exchange, and one fingerprint for each whole day (the DAY HASH).
+- The DAY HASH is one plain SHA-256 fingerprint of the whole day's text. The code on GitHub joins fingerprints in a Merkle tree, which is a different method, so running that code does not give the DAY HASH.
+- Since December 21, 2026, the DAY HASH is stamped through OpenTimestamps, a free public service that ties a fingerprint to the Bitcoin blockchain. These stamps share a Bitcoin transaction with other people's stamps; they are not solo posts.
+- Greg made the MerkleHash code public on GitHub on December 23, 2026: https://github.com/hillierg2/merklehash
+
+Still planned, not done yet:
+- A solo post of each day's fingerprint on Stellar and on Ethereum from Greg's own wallet. None has been made yet.
+- The same daily records kept by ChatGPT and Gemini as well as Claude. Today only Claude's record runs this way.
+- A tool anyone can use to make and check their own receipts.
+- A new, plainer name.
+
+What a stamp shows, and what it does not: a stamp shows that a fingerprint existed by the time of that Bitcoin block, and that the record has not changed since, if the fingerprint still matches. It does not show that a record is complete, true, or that the AI's answer was right.
+
+THE STORY IN SHORT, OLDEST FIRST (written by Claude)
+
+December 8, 2023. Kary Oberbrunner gives the TEDx talk "Blockchain: The Future of Intellectual Property Protection" in Oshkosh, Wisconsin (listed at https://digitalcommons.cedarville.edu/business_administration_presentations/134). In October 2026 Greg named this talk as one of the main reasons he started protecting ideas on the Bitcoin blockchain. The talk was an inspiration; it does not date MerkleHash itself to 2023.
+
+2024. Greg's daily work with AI begins. The earliest exchange that survives is from August 2024. No 2024 conversation about fingerprints, timestamps or blockchains was found.
+
+February to April 2025. The first signs of the idea appear in Greg's AI records: putting a dated mark on an idea so it can be shown later, and a first service that would give a person a timestamped record of their idea.
+
+May to September 2025. Fair Share is described as a fair invention system built on SHA-256 fingerprints and OpenTimestamps.
+
+September 2025. The first MerkleHash conversations. Each AI message gets a fingerprint, a day's fingerprints are joined into one Merkle tree with one top fingerprint, and that top fingerprint is stamped on Bitcoin. On September 30, 2025 comes the earliest dated use of the name, on a receipt for the question "Why will Merkle Hash work?"
+
+October to November 2025. The rules are written down exactly (three fingerprints per exchange, a daily tree closed at midnight), and a first program is drafted. Greg starts asking every AI to fingerprint its replies.
+
+December 2025. A written MerkleHash specification is reviewed, and Greg speaks some of his clearest words on why MerkleHash matters (quoted below).
+
+January to March 2026. A ten-document technical package is written: a specification, test cases, examples and a plan for a builder.
+
+April to October 2026. MerkleHash is planned as the timestamp layer for Fair Share's other work ("a hash is a receipt, not a deed"). Greg rules that each idea gets its own stamp, not a bundled one.
+
+November 2026. Greg asks that every AI reply he gets carry a timestamp and a SHA-256 fingerprint, and sets one exact footer for all of them.
+
+December 5 to 9, 2026. Greg calls MerkleHash "Accountable AI" and his free gift to the world. The main rules are locked: a daily record from each AI, one fingerprint per day, an exact character-for-character match, and hourly logs with summaries and key words.
+
+December 11, 2026. "Practice what we preach": Claude starts keeping its own records with Greg in MerkleHash form, every hour, with one DAY HASH each night.
+
+December 15, 2026. Greg rules that MerkleHash will be open-source technology. He publishes a public page about it on Manifund: https://manifund.org/projects/merklehash-a-mix-of-merkle-trees-and-sha-256-hashes---name-may-change
+
+December 21 and 22, 2026. The first real blockchain stamp of a day record: the December 21 DAY HASH goes into Bitcoin through OpenTimestamps. Greg chooses Stellar as the first chain for his own solo nightly post. Version 1 of the Codex is finished and stamped on December 22.
+
+December 22 and 23, 2026. Dot (ChatGPT) reviews the record and sends corrections, which are in this version. Greg makes the code public on GitHub, and asks for this version 2.
+
+GREG'S OWN WORDS ABOUT MERKLEHASH, OLDEST FIRST (copied exactly)
+
+December 12 to 14, 2025 (spoken):
+"Like, barriers are not blockers to me. Barriers are you know, meant to be overcome. They're challenges."
+"I don't want Merkle Hash to get buried."
+"I'm trying to give this tool to the world so that the world knows that I mean business, that fair share innovation is here to stay. And that this is the fingerprint."
+
+November 2026 (spoken):
+"Everything inside those brackets, everything inside those quotations, sorry, is what I need in the SHA-256 hash. So where the quotation begins and the quotation ends, that's the, that's the Merkle hash. We're going to keep track of everything, every output you give me, period, right across the board, forever"
+
+December 5, 2026:
+"Let’s record history for 24 hours (12am to 12am) and put history on the blockchain as a single hash that represents the days content. The history has multiple hashes but only one master hash at 12am."
+
+December 22, 2026 (spoken, as Dot wrote it down):
+"We also need to document the fact that we're changing the name from Merkle Hash to something else. We haven't decided yet on what we're gonna call it."
+
+DAILY FINGERPRINTS (DAY HASHES), DECEMBER 11 TO 22, 2026
+
+Each DAY HASH is the SHA-256 fingerprint of one full Alberta day (midnight to midnight) of Claude's MerkleHash record with Greg. The records themselves are private; only the fingerprints are shown. This edition is stamped through OpenTimestamps. Once that stamp is confirmed in Bitcoin, anyone can check that all twelve fingerprints existed by the time of that Bitcoin block.
+
+2026-12-11: 10267bf5ec8586f4b46f339f681a60b78fd97abc88c0da1041e5b2074d236dae
+2026-12-12: aa7efa7b951b204c9cb9f59b7c8ab8c82f1710563707090fc755efd7584eccb8
+2026-12-13: 4e91edf0b4d0a3d5143b4f8d1ca58bb92dd8a78df31db4cf7357f0912e07dc19
+2026-12-14: e7cfa4411827f327452ec2d535e3ef54b8bca38542e94d5dfe0b465b5e45b920
+2026-12-15: 058b83d5a012acba322be3bad9a9374e406a0956298f060b8e7569d41c59ae01
+2026-12-16: 015824b8996fc327d4fe259d83012bebc45297103ba9c65d7f103b58317b7d9e
+2026-12-17: 8bface5d469096b37cb24e47e5a5c89c33787df9595e195a0f7c073d3c8e3fa9
+2026-12-18: 5a09d87e15e03004ad623a0e6edfe1cfc0ec1c04197c9ea9b4432758058db2fb
+2026-12-19: c50655db7d5bf56f5d4da69f3aca5025ca5e0c49e1810365f70e36dcda6bc9bf
+2026-12-20: 60876eb526afefea98d97a187fbba54bd9960bd85897d629cec66a137e93101e
+2026-12-21: 56bab63b0eab36933718bc60442f815450917c905ec17a8d07cba436d7092961
+2026-12-22: 936d55a341eec385c9187864e80f71b62ba18b37ffe93d0b900a5bf6fcacf857
+
+A LONGER PRIVATE RECORD
+
+A longer private record of this history exists. Its SHA-256 fingerprint is:
+74685c91b75f13e3ef8de94fa39e8aa3ea2e73d8345396a30fad7f311a706631
+
+HOW TO CHECK THIS EDITION
+
+1. Use the plain-text file of this edition, not a copy from a web page, because web pages can change spaces and line breaks.
+2. The fingerprint covers everything from the first letter of the title through the end of the Timestamp line below, with no line break after it.
+3. Paste exactly that into any SHA-256 calculator. The 64 characters that come out should match the SHA-256 line.
+4. To check the Bitcoin stamp, open https://opentimestamps.org and drop in the plain-text file that ends at the Timestamp line, together with its .ots proof file. The page says which Bitcoin block it is in. A new stamp takes a few hours to reach Bitcoin.
+
+────────────────────────────────────────────────────────
+
+Timestamp: December 24, 2026, 12:10:43 a.m. Alberta time (UTC-6)
