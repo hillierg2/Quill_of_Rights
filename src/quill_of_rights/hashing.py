@@ -15,7 +15,7 @@ LEAF_VERSION = "MH1.1"
 
 
 def normalize_text(text: str) -> bytes:
-    """Return the exact bytes MerkleHash hashes for a piece of text."""
+    """Return the exact bytes The Quill of Rights hashes for a piece of text."""
     text = unicodedata.normalize("NFC", text)
     if text.startswith("\ufeff"):
         text = text[1:]

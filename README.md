@@ -1,12 +1,10 @@
-# MerkleHash
+# The Quill of Rights
 
-MerkleHash (Note: Merkle trees and SHA-256 hashes are unfamiliar to most people, so the name will likely change)
-
-MerkleHash is free, open-source technology from Fair Share Innovation, a small company in Peace River, Alberta, Canada. In the founder's words, it is "my gift to the world." And: "my goal is not to make money. My goal is to give the world seatbelts."
+The Quill of Rights is free, open-source technology from Fair Share Innovation, a small company in Peace River, Alberta, Canada. In the founder's words, it is "my gift to the world." And: "my goal is not to make money. My goal is to give the world seatbelts."
 
 ## What it does, in plain English
 
-Every time a person and an AI trade messages, MerkleHash gives each message a digital fingerprint: a 64-character code made with SHA-256. Change one period, one number or one space, and the fingerprint changes completely. Anyone can check a fingerprint with any free SHA-256 calculator.
+Every time a person and an AI trade messages, The Quill of Rights gives each message a digital fingerprint: a 64-character code made with SHA-256. Change one period, one number or one space, and the fingerprint changes completely. Anyone can check a fingerprint with any free SHA-256 calculator.
 
 For each exchange it makes three fingerprints:
 
@@ -22,7 +20,7 @@ Later, anyone holding one exchange and its short proof can check it belongs to t
 
 Parents, small business owners, reporters and courts all run into the same problem: "he said, she said" about what was said online or what an AI said. A screenshot can be faked and a log can be edited. A fingerprint stamped on a blockchain can't be changed after the fact.
 
-The founder has kept a nightly MerkleHash record of his own AI conversations since December 11, 2026. The record for December 21, 2026 was stamped through OpenTimestamps and confirmed in Bitcoin block 981179.
+The founder has kept a nightly Quill of Rights record of his own AI conversations since December 11, 2026. The record for December 21, 2026 was stamped through OpenTimestamps and confirmed in Bitcoin block 981179.
 
 ## Try it
 
@@ -30,17 +28,17 @@ You need Python 3.8 or newer. Nothing else to install.
 
 Fingerprint a piece of text:
 
-    PYTHONPATH=src python3 -m merklehash hash "Hello"
+    PYTHONPATH=src python3 -m quill_of_rights hash "Hello"
 
-Build a day's record from a file with one exchange per line (see examples/sample_day.jsonl):
+Build a day's record from a file with one exchange per line (see examples/sample-day.jsonl):
 
-    PYTHONPATH=src python3 -m merklehash day examples/sample_day.jsonl 2026-12-22 out
+    PYTHONPATH=src python3 -m quill_of_rights day examples/sample-day.jsonl 2026-12-22 out
 
 That writes the day's root (out/root.txt), every leaf (out/leaves.txt) and a proof for each exchange (out/proofs/).
 
 Check one exchange against the day's root:
 
-    PYTHONPATH=src python3 -m merklehash verify out/proofs/turn_000002.json
+    PYTHONPATH=src python3 -m quill_of_rights verify out/proofs/turn_000002.json
 
 Stamp the day's root on Bitcoin (needs the free OpenTimestamps client, pip install opentimestamps-client):
 

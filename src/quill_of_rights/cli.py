@@ -1,4 +1,4 @@
-"""Command line: python -m merklehash <command>
+"""Command line: python -m quill_of_rights <command>
 
   hash TEXT                    fingerprint one piece of text
   hash-file PATH               fingerprint a file's text

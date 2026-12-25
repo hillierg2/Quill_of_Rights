@@ -7,12 +7,12 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
-from merklehash import (  # noqa: E402
+from quill_of_rights import (  # noqa: E402
     normalize_text, fingerprint_exchange, leaf_string,
     merkle_root, merkle_proof, verify_proof,
 )
-from merklehash.hashing import hash_text  # noqa: E402
-from merklehash.cli import main  # noqa: E402
+from quill_of_rights.hashing import hash_text  # noqa: E402
+from quill_of_rights.cli import main  # noqa: E402
 
 
 class GoldenVectors(unittest.TestCase):
@@ -89,7 +89,7 @@ class Tree(unittest.TestCase):
 class CommandLine(unittest.TestCase):
     def test_day_then_verify(self):
         here = os.path.dirname(__file__)
-        sample = os.path.join(here, "..", "examples", "sample_day.jsonl")
+        sample = os.path.join(here, "..", "examples", "sample-day.jsonl")
         with tempfile.TemporaryDirectory() as out:
             self.assertEqual(main(["day", sample, "2026-12-22", out]), 0)
             proof = os.path.join(out, "proofs", "turn_000002.json")

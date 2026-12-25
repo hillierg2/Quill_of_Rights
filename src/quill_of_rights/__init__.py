@@ -1,4 +1,4 @@
-"""MerkleHash: SHA-256 fingerprints and Merkle trees for proving that a
+"""The Quill of Rights: SHA-256 fingerprints and Merkle trees for proving that a
 conversation existed, word for word, at a point in time."""
 
 from .hashing import normalize_text, sha256_hex, fingerprint_exchange, leaf_string

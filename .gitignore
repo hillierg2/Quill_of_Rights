@@ -2,6 +2,5 @@ __pycache__/
 .pytest_cache/
 .venv/
 *.egg-info/
-proofpack_*/
 out/
 .DS_Store
