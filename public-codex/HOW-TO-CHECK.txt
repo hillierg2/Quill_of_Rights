@@ -1,9 +1,9 @@
-How to check The Quill of Rights Codex, public edition, version 2.1
+How to check The Quill of Rights Codex, public edition, version 2.2
 
-1. codex-v2.1-public.txt is the exact text that was fingerprinted. It ends with the Timestamp line.
-2. codex-v2.1-public.sha256.txt holds its SHA-256 fingerprint.
-3. To check the fingerprint on a computer, run: sha256sum codex-v2.1-public.txt
-   Or paste the whole text of codex-v2.1-public.txt into any SHA-256 calculator.
-   Either way, the 64 characters should match codex-v2.1-public.sha256.txt.
-4. To check the Bitcoin stamp, open https://opentimestamps.org and drop in codex-v2.1-public.txt together with codex-v2.1-public.txt.ots. The page says which Bitcoin block holds it. A new stamp takes a few hours to reach Bitcoin.
+1. codex-v2.2-public.txt is the exact text that was fingerprinted. It ends with the Timestamp line.
+2. codex-v2.2-public.sha256.txt holds its SHA-256 fingerprint.
+3. To check the fingerprint on a computer, run: sha256sum codex-v2.2-public.txt
+   Or paste the whole text of codex-v2.2-public.txt into any SHA-256 calculator.
+   Either way, the 64 characters should match codex-v2.2-public.sha256.txt.
+4. To check the Bitcoin stamp, open https://opentimestamps.org and drop in codex-v2.2-public.txt together with codex-v2.2-public.txt.ots. The page says which Bitcoin block holds it. A new stamp takes a few hours to reach Bitcoin.
 5. If even one letter of the text is changed, the fingerprint will not match.

@@ -1,5 +1,5 @@
 The Quill of Rights Codex, public edition
-Version 2.1, December 25, 2026
+Version 2.2, December 25, 2026
 Fair Share Innovation, Peace River, Alberta, Canada. Greg Hillier, founder. Gathered and written by Claude (an AI made by Anthropic), with corrections from Dot (ChatGPT).
 
 BOTTOM LINE
@@ -7,7 +7,7 @@ BOTTOM LINE
 What this is: the public, shortened edition of The Quill of Rights Codex, the history of The Quill of Rights told oldest first. The Quill of Rights gives every AI question and answer a digital fingerprint. Each night, one fingerprint is made for the whole day's record and stamped on a public blockchain, so anyone can later check that the record was not changed.
 What it holds: why this is being done; what works today and what is still planned; the story in short; Greg's own words about The Quill of Rights, copied exactly except for the name; the daily fingerprints from December 11 to 22, 2026; and how to check every fingerprint in this edition.
 What to understand first: Greg's own words are always in quotation marks and copied exactly, with one change: where he used an earlier name for this project, the name it has now stands in square brackets. Everything else was written by Claude. Plans are called plans, and estimates are called estimates.
-The name: Greg chose the name The Quill of Rights on December 25, 2026. Version 2.1 has the same text as version 2 of December 23, 2026, except for the name and the lines that go with it.
+The name: Greg chose the name The Quill of Rights on December 25, 2026. Version 2.2 has the same text as version 2 of December 23, 2026, except for the name and the lines that go with it.
 Where the full record is: a longer private record of the same history exists. Its fingerprint is given at the end of this edition.
 
 WHY WE ARE DOING THIS
@@ -27,7 +27,7 @@ Working today (December 23, 2026):
 - Since December 11, 2026, Claude keeps Greg's own conversations with it as a Quill of Rights record: saved every hour, a fingerprint for each question, each answer and each exchange, and one fingerprint for each whole day (the DAY HASH).
 - The DAY HASH is one plain SHA-256 fingerprint of the whole day's text. The code on GitHub joins fingerprints in a Merkle tree, which is a different method, so running that code does not give the DAY HASH.
 - Since December 21, 2026, the DAY HASH is stamped through OpenTimestamps, a free public service that ties a fingerprint to the Bitcoin blockchain. These stamps share a Bitcoin transaction with other people's stamps; they are not solo posts.
-- Greg made the code public on GitHub on December 23, 2026: https://github.com/hillierg2/quill-of-rights
+- Greg made the code public on GitHub on December 23, 2026: https://github.com/hillierg2/Quill_of_Rights
 
 Still planned, not done yet:
 - A solo post of each day's fingerprint on Stellar and on Ethereum from Greg's own wallet. None has been made yet.
@@ -68,7 +68,7 @@ December 21 and 22, 2026. The first real blockchain stamp of a day record: the D
 
 December 22 and 23, 2026. Dot (ChatGPT) reviews the record and sends corrections, which are in this version. Greg makes the code public on GitHub, and asks for version 2 of this Codex.
 
-December 25, 2026. Greg names the project The Quill of Rights. This version 2.1 carries the new name.
+December 25, 2026. Greg names the project The Quill of Rights. This version 2.2 carries the new name.
 
 GREG'S OWN WORDS ABOUT THE QUILL OF RIGHTS, OLDEST FIRST (copied exactly, with the name it has now in square brackets)
 
@@ -117,4 +117,4 @@ HOW TO CHECK THIS EDITION
 
 ────────────────────────────────────────────────────────
 
-Timestamp: December 25, 2026, 1:49:56 a.m. Alberta time (UTC-6)
+Timestamp: December 25, 2026, 1:58:23 a.m. Alberta time (UTC-6)
