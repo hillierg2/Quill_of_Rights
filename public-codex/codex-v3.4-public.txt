@@ -1,0 +1,244 @@
+The Quill of Rights Codex, public edition
+Version 3.4, December 25, 2026
+Fair Share Innovation, Peace River, Alberta, Canada. Greg Hillier, founder. Gathered and written by Claude (an AI made by Anthropic), with corrections from Dot (ChatGPT).
+
+BOTTOM LINE
+
+What this is: the public, shortened edition of The Quill of Rights Codex, the history of The Quill of Rights told oldest first. The Quill of Rights gives AI questions and answers a digital fingerprint. Since December 21, 2026, one fingerprint has been made each night for the whole day's record and stamped on a public blockchain, so anyone can later check that the record was not changed.
+What it holds: why this is being done; what works today and what is still planned; the story in short; Greg's own words about The Quill of Rights, copied exactly except for the name; four made-up samples that show how The Quill of Rights works; the daily fingerprints from December 11 to 23, 2026; and how to check every fingerprint in this edition.
+What to understand first: Greg's own words are always in quotation marks and copied exactly, with one change: where he used an earlier name for this project, the name it has now stands in square brackets. Everything else was written by Claude. Plans are called plans, and estimates are called estimates.
+The name: Greg chose the name The Quill of Rights on December 25, 2026.
+What is still uncertain: Greg has not yet chosen which of the project's written rules it will follow.
+Earlier edition: this version 3.4 replaces the public edition version 2.2, published on GitHub on December 25, 2026 at 1:58 a.m. Alberta time, with fingerprint 4500af6568a29b1b8531eb91fac23314672e55d365fab8aafd71dad3068f5cf5. Version 2.2 is version 2 with the new name. Version 3.4 adds the samples, says which days were stamped, and adds a warning about short answers.
+Where the full record is: a longer private record of the same history exists. Its fingerprint is given at the end of this edition.
+
+WHY WE ARE DOING THIS
+
+People do not fully trust AI, and when an AI answer causes harm, it is often hard to prove later what the AI actually said. The Quill of Rights is meant to be a simple, free receipt for AI answers: proof of what was said and when, without having to show the private words to anyone. The code is public on GitHub under the MIT licence, and Greg plans to keep the core free.
+
+In Greg's own words:
+"the goal of [The Quill of Rights] is to give away a high value product for free to the world with the expectation that if it does create value, that People give back." (December 2025)
+"And I know that AI wants to be trusted on the world stage. The reason why people don't use AI is they don't trust it. And I want AI outputs to be accountable" (December 2025)
+"My goal is not to make money. My goal is to give the world seatbelts." (December 2026)
+
+The Codex keeps the project's own history the same way The Quill of Rights keeps AI records: in one place, fingerprinted, and stamped on a public blockchain.
+
+WHAT WORKS TODAY, AND WHAT IS STILL PLANNED
+
+Working today (December 25, 2026):
+- Since December 11, 2026, Claude keeps Greg's own conversations with it as a Quill of Rights record: saved every hour, a fingerprint for each question, each answer and each exchange, and one fingerprint for each whole day (the DAY HASH). This record covers Greg's main Claude chat and the work started from it. His other Claude chats are not in it.
+- The DAY HASH is one plain SHA-256 fingerprint of the whole day's text. That is a simpler method than the Merkle tree shown in Sample 3 below, so the two methods give different fingerprints. The exchange fingerprints in Greg's own records are also made in a slightly different way from Sample 1: they join the answer, the question and the fingerprints of those two, with no time inside.
+- The DAY HASHES for December 21, 22 and 23, 2026 were stamped through OpenTimestamps, a free public service that ties a fingerprint to the Bitcoin blockchain. These stamps share a Bitcoin transaction with other people's stamps; they are not solo posts.
+- Greg made the code public on GitHub on December 23, 2026. Its address now is https://github.com/hillierg2/Quill_of_Rights
+- The code published with this edition follows the rules shown in the samples below, and anyone can run it to get the same sample fingerprints.
+
+Still planned, not done yet:
+- A solo post of each day's fingerprint on Stellar and on Ethereum from Greg's own wallet. None has been made yet.
+- The same daily records kept by ChatGPT and Gemini as well as Claude. Today only Claude's record runs this way.
+- Two more parts of the tool: a digital signature on each receipt, showing who made it, and one bundle for each receipt that holds everything needed to check it, Bitcoin stamp included. Neither is built yet.
+
+A warning about short answers: do not publish the fingerprint of a short answer, such as Yes or No, on its own. Anyone can work out the fingerprint of a short word and match it. For example, the word Yes always gives 85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e, for everyone. A day fingerprint, like the ones in this edition, covers a whole day of private text, so it can't be guessed this way.
+
+What a stamp shows, and what it does not: a stamp shows that a fingerprint existed by the time of that Bitcoin block, and that the record has not changed since, if the fingerprint still matches. It does not show that a record is complete, true, or that the AI's answer was right.
+
+MADE-UP SAMPLES: HOW THE QUILL OF RIGHTS WORKS
+
+These four samples are made up to show how The Quill of Rights works. They are not Greg's records and not real conversations. Each one gives the exact text that goes into each fingerprint, so anyone can check it.
+
+They follow the rules in the project's technical specification of March 2026. Newer rules were drafted in December 2026, and Greg has not yet chosen which rules The Quill of Rights will use. One of the newer ones adds a secret code to each receipt, so that a short answer's fingerprint can't be guessed. Claude's nightly DAY HASH, listed further down, uses a simpler method: one plain fingerprint of the whole day's text.
+
+How to check a sample: copy only the text between the line that says START and the line that says END. Do not copy those two lines. Keep every line break and blank line exactly as shown, and add nothing after the last character. Paste it into any SHA-256 calculator.
+
+Sample 1. One question and its answer
+
+The question (the input), exactly:
+START
+What colour do you get when you mix blue and yellow paint?
+END
+Its fingerprint (INPUT): 5f8121ecbdccd6d4d26671b3c348be29d5c72234f51a5eeb5dde10a36979feb2
+
+The answer (the output), exactly:
+START
+You get green.
+END
+Its fingerprint (OUTPUT): 661d54b4bb73cd673308d9881834874e41b0bccfa63a5eae44215a2173b9f49a
+
+The whole exchange: the answer, the question and the time, set out in this exact form:
+START
+Output:
+You get green.
+
+Input:
+What colour do you get when you mix blue and yellow paint?
+
+Timestamp:
+2026-12-01T15:00:00Z
+END
+Its fingerprint (the exchange, called MAIN in the specification): 422d569e22a9b74e0b6bdb86705548c1e8b9dc2681571a2373328df834630fa1
+
+The time is written the standard way, in world time (UTC). 2026-12-01T15:00:00Z means December 1, 2026 at 3:00 p.m. world time, which is 9:00 a.m. in Alberta.
+
+Sample 2. Change one full stop, and the fingerprint changes completely
+
+Here is the same answer with the full stop taken off the end:
+START
+You get green
+END
+Its fingerprint (OUTPUT): 07dd770ace5bc737fb429c5f829ce0095f803fd7ad011c460143ddb52d29d80e
+
+Compare it with Sample 1: 661d54b4... became 07dd770a... One missing dot changed every part of the fingerprint. The question's fingerprint did not change, because the question did not change. The exchange fingerprint changed too, from 422d569e... to 52c994ca0cea18a4fee0466eb22970e84877815a5e02df3d55dc236181f3a371.
+
+Sample 3. A small made-up day, rolled up into one day fingerprint
+
+A made-up day has three exchanges. The first is Sample 1. The other two:
+
+Exchange 2, the whole exchange, exactly:
+START
+Output:
+There are seven days in a week.
+
+Input:
+How many days are in a week?
+
+Timestamp:
+2026-12-01T15:05:00Z
+END
+Its fingerprint (MAIN): d274f708e3173aafb96bd7ba7e6bb059143a6a10cfb31ca94d4c70daebe930cb
+
+Exchange 3, the whole exchange, exactly:
+START
+Output:
+The opposite of hot is cold.
+
+Input:
+What is the opposite of hot?
+
+Timestamp:
+2026-12-01T15:10:00Z
+END
+Its fingerprint (MAIN): a49eb037ce73084d6a6a84d86c937c8e1040371fec10271de129f1ef2a6a5f71
+
+The three exchange fingerprints are joined in a Merkle tree, the way the specification says:
+1. Each exchange fingerprint gets a 00 put in front of it and is fingerprinted again.
+   Exchange 1 gives 14702615916b76cafaf192603d6d43b39f6a6fa4f1b6bdc4a3bb9edcb4cea4d8
+   Exchange 2 gives 79d8f7df6101c5f0f71d493f7fc85cd4bf7a6386627edda1131022c16ab36425
+   Exchange 3 gives 6610542d7f7d258c60eaf08b5c78ab51aabe12464f93b8000af3ec9ef488f24e
+2. The first two are joined: 01, then the first, then the second, fingerprinted together.
+   That gives 81c494459dc11d62db02583f12fb09be8da9bea6da8d0302f0e5e7c88b7a6903
+   The third has no partner, so it moves up unchanged. It is not copied to make a pair.
+3. Those two are joined the same way: 01, then 81c49445..., then 6610542d..., fingerprinted together.
+   That gives the day fingerprint: 2569ef0c806f7c10f80911597be2d53477aee61c9f4f6a56d1ea691b16b419b5
+
+The 00 and 01 in front keep a single exchange from ever being mistaken for a pair. These steps join the fingerprints as raw computer bytes, not as text. An ordinary SHA-256 calculator page that takes typed text will not give the same results for steps 1 to 3. It needs a calculator that accepts "hex" input, which means the letters-and-numbers form that fingerprints are written in. For example, for exchange 1 in step 1, enter as hex: 00422d569e22a9b74e0b6bdb86705548c1e8b9dc2681571a2373328df834630fa1
+
+Sample 4. A check that passes, beside a check that fails
+
+Suppose the Sample 1 exchange fingerprint, 422d569e22a9b74e0b6bdb86705548c1e8b9dc2681571a2373328df834630fa1, was stamped on the blockchain that day.
+
+Passes: later, someone shows the exchange exactly as in Sample 1. Its fingerprint comes out 422d569e22a9b74e0b6bdb86705548c1e8b9dc2681571a2373328df834630fa1. It matches the stamped one, so the record has not changed since it was stamped.
+
+Fails: someone shows the same exchange, but the answer now says "You get blue." instead of "You get green.":
+START
+Output:
+You get blue.
+
+Input:
+What colour do you get when you mix blue and yellow paint?
+
+Timestamp:
+2026-12-01T15:00:00Z
+END
+Its fingerprint comes out 720139c43a8eb9a36e79a69b2c9d6bb2c0997813f4107a40c68d343802e657f2. It does not match the stamped one, so this is not the record that was stamped.
+
+A match shows the words have not changed. It does not show that the answer was right.
+
+THE STORY IN SHORT, OLDEST FIRST (written by Claude)
+
+December 8, 2023. Kary Oberbrunner gives the TEDx talk "Blockchain: The Future of Intellectual Property Protection" in Oshkosh, Wisconsin (listed at https://digitalcommons.cedarville.edu/business_administration_presentations/134). In October 2026 Greg named this talk as one of the main reasons he started protecting ideas on the Bitcoin blockchain. The talk was an inspiration; it does not date The Quill of Rights itself to 2023.
+
+2024. Greg's daily work with AI begins. The earliest exchange that survives is from August 2024. No 2024 conversation about fingerprints, timestamps or blockchains was found.
+
+February to April 2025. The first signs of the idea appear in Greg's AI records: putting a dated mark on an idea so it can be shown later, and a first service that would give a person a timestamped record of their idea.
+
+May to September 2025. Fair Share is described as a fair invention system built on SHA-256 fingerprints and OpenTimestamps.
+
+September 2025. The first conversations about The Quill of Rights, under an earlier name. Each AI message gets a fingerprint, a day's fingerprints are joined into one Merkle tree with one top fingerprint, and the plan is for that top fingerprint to be stamped on Bitcoin. On September 30, 2025 comes the earliest dated use of that earlier name, on a receipt for the question "Why will [The Quill of Rights] work?"
+
+October to November 2025. The rules are written down exactly (three fingerprints per exchange, a daily tree closed at midnight), and a first program is drafted. Greg starts asking every AI to fingerprint its replies.
+
+December 2025. A written specification is reviewed, and Greg speaks some of his clearest words on why the project matters (quoted below).
+
+January to March 2026. A ten-document technical package is written: a specification, test cases, examples and a plan for a builder.
+
+April to October 2026. The Quill of Rights is planned as the timestamp layer for Fair Share's other work ("a hash is a receipt, not a deed"). Greg rules that each idea gets its own fingerprint, not one bundled with other ideas.
+
+November 2026. Greg asks that every AI reply he gets carry a timestamp and a SHA-256 fingerprint, and sets one exact footer for all of them.
+
+December 5 to 9, 2026. Greg calls the project "Accountable AI" and his free gift to the world. He sets out the main rules he wants: a daily record from each AI, one fingerprint per day, an exact character-for-character match, and hourly logs with summaries and key words.
+
+December 11, 2026. "Practice what we preach": Claude starts keeping its own records with Greg in Quill of Rights form, every hour, with one DAY HASH each night.
+
+December 15, 2026. Greg rules that The Quill of Rights will be open-source technology. He publishes a public page about it on Manifund: https://manifund.org/hillierg2
+
+December 21 and 22, 2026. The first real blockchain stamp of a day record: the December 21 DAY HASH goes into Bitcoin through OpenTimestamps. Greg chooses Stellar as the first chain for his own solo nightly post. Version 1 of the Codex is finished and stamped on December 22.
+
+December 22 and 23, 2026. Dot (ChatGPT) reviews the record and sends corrections, which are in this version. Greg makes the code public on GitHub, and asks for a version 2. A shorter public edition of version 2 is published on GitHub on December 24, 2026.
+
+December 24 and 25, 2026. Greg asks for a new name, and on December 25 he chooses The Quill of Rights. The GitHub page and the Manifund page take the new name, and the public edition on GitHub becomes version 2.2. This version 3.4 follows it.
+
+GREG'S OWN WORDS ABOUT THE QUILL OF RIGHTS, OLDEST FIRST (copied exactly, with the name it has now in square brackets)
+
+December 12 to 14, 2025 (spoken):
+"Like, barriers are not blockers to me. Barriers are you know, meant to be overcome. They're challenges."
+"I don't want [The Quill of Rights] to get buried."
+"I'm trying to give this tool to the world so that the world knows that I mean business, that fair share innovation is here to stay. And that this is the fingerprint."
+
+November 2026 (spoken):
+"Everything inside those brackets, everything inside those quotations, sorry, is what I need in the SHA-256 hash. So where the quotation begins and the quotation ends, that's the, that's the [Quill of Rights]. We're going to keep track of everything, every output you give me, period, right across the board, forever"
+
+December 5, 2026:
+"Let’s record history for 24 hours (12am to 12am) and put history on the blockchain as a single hash that represents the days content. The history has multiple hashes but only one master hash at 12am."
+
+December 22, 2026 (spoken, as Dot wrote it down):
+"We also need to document the fact that we're changing the name from [the earlier name] to something else. We haven't decided yet on what we're gonna call it."
+
+December 24, 2026:
+"I think it would be wise for us to give it a new name."
+
+December 25, 2026:
+"Quill of rights?"
+"Lock it in!"
+
+DAILY FINGERPRINTS (DAY HASHES), DECEMBER 11 TO 23, 2026
+
+Each DAY HASH is the SHA-256 fingerprint of one full Alberta day (midnight to midnight) of Claude's Quill of Rights record with Greg. The records themselves are private; only the fingerprints are shown. This edition is stamped through OpenTimestamps. Once that stamp is confirmed in Bitcoin, anyone can check that all thirteen fingerprints existed by the time of that Bitcoin block.
+
+2026-12-11: 10267bf5ec8586f4b46f339f681a60b78fd97abc88c0da1041e5b2074d236dae
+2026-12-12: aa7efa7b951b204c9cb9f59b7c8ab8c82f1710563707090fc755efd7584eccb8
+2026-12-13: 4e91edf0b4d0a3d5143b4f8d1ca58bb92dd8a78df31db4cf7357f0912e07dc19
+2026-12-14: e7cfa4411827f327452ec2d535e3ef54b8bca38542e94d5dfe0b465b5e45b920
+2026-12-15: 058b83d5a012acba322be3bad9a9374e406a0956298f060b8e7569d41c59ae01
+2026-12-16: 015824b8996fc327d4fe259d83012bebc45297103ba9c65d7f103b58317b7d9e
+2026-12-17: 8bface5d469096b37cb24e47e5a5c89c33787df9595e195a0f7c073d3c8e3fa9
+2026-12-18: 5a09d87e15e03004ad623a0e6edfe1cfc0ec1c04197c9ea9b4432758058db2fb
+2026-12-19: c50655db7d5bf56f5d4da69f3aca5025ca5e0c49e1810365f70e36dcda6bc9bf
+2026-12-20: 60876eb526afefea98d97a187fbba54bd9960bd85897d629cec66a137e93101e
+2026-12-21: 56bab63b0eab36933718bc60442f815450917c905ec17a8d07cba436d7092961
+2026-12-22: 936d55a341eec385c9187864e80f71b62ba18b37ffe93d0b900a5bf6fcacf857
+2026-12-23: c24931ee17338f7f1fdab7a52040227f33316ab9ca179fa0d35475abb011342c
+
+A LONGER PRIVATE RECORD
+
+A longer private record of this history exists. Its SHA-256 fingerprint is:
+6962843e9ebf43fcd0e5a2a522a9c93c9331e0c795ab9a495658a03d0eff82e7
+
+HOW TO CHECK THIS EDITION
+
+1. Use the plain-text file of this edition, not a copy from a web page, because web pages can change spaces and line breaks.
+2. The fingerprint covers everything from the first letter of the title through the end of the Timestamp line below, with no line break after it.
+3. Paste exactly that into any SHA-256 calculator. The 64 characters that come out should match the SHA-256 line.
+4. To check the Bitcoin stamp, open https://opentimestamps.org and drop in the plain-text file that ends at the Timestamp line, together with its .ots proof file. The page says which Bitcoin block it is in. A new stamp takes a few hours to reach Bitcoin.
+
+────────────────────────────────────────────────────────
+
+Timestamp: December 25, 2026, 2:06:31 a.m. Alberta time (UTC-6)

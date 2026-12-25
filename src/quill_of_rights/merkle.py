@@ -1,60 +1,73 @@
-"""Merkle tree over a day's leaves.
+"""Merkle tree (Specification section 7).
 
-Each leaf string is hashed with SHA-256. Pairs are joined (raw 32-byte
-hashes, left then right) and hashed again, level by level, until one root
-remains. If a level has an odd count, its last hash is paired with itself
-(the same rule Bitcoin uses).
+- Leaves are main_hash values, in sequence order.
+- Leaf node     = SHA-256( 0x00 || leaf bytes )
+- Internal node = SHA-256( 0x01 || left bytes || right bytes )
+- Odd count at a level: the last node moves up unchanged. It is never
+  doubled (doubling lets two different days share one root, the problem
+  known as CVE-2012-2459).
+- One leaf: the root is SHA-256( 0x00 || leaf ) and the path is empty.
+- No leaves: refused.
 """
 
 import hashlib
-from typing import List, Dict
+from typing import Dict, List
 
 
 def _h(b: bytes) -> bytes:
     return hashlib.sha256(b).digest()
 
 
-def leaf_hash(leaf: str) -> bytes:
-    return _h(leaf.encode("utf-8"))
+def _leaf_node(leaf_hex: str) -> bytes:
+    return _h(b"\x00" + bytes.fromhex(leaf_hex))
 
 
-def _levels(leaves: List[str]) -> List[List[bytes]]:
-    if not leaves:
-        raise ValueError("a Merkle tree needs at least one leaf")
-    level = [leaf_hash(x) for x in leaves]
-    levels = [level]
-    while len(level) > 1:
-        if len(level) % 2:
-            level = level + [level[-1]]
-            levels[-1] = level
-        level = [_h(level[i] + level[i + 1]) for i in range(0, len(level), 2)]
-        levels.append(level)
-    return levels
+def _join(left: bytes, right: bytes) -> bytes:
+    return _h(b"\x01" + left + right)
 
 
-def merkle_root(leaves: List[str]) -> str:
-    """The day's root fingerprint (64 hex characters)."""
-    return _levels(leaves)[-1][0].hex()
+def build_merkle_root(leaf_hashes: List[str]) -> str:
+    if not leaf_hashes:
+        raise ValueError("Cannot build Merkle root from empty list")
+    nodes = [_leaf_node(x) for x in leaf_hashes]
+    while len(nodes) > 1:
+        nxt = [_join(nodes[i], nodes[i + 1]) for i in range(0, len(nodes) - 1, 2)]
+        if len(nodes) % 2 == 1:
+            nxt.append(nodes[-1])
+        nodes = nxt
+    return nodes[0].hex()
 
 
-def merkle_proof(leaves: List[str], index: int) -> List[Dict[str, str]]:
-    """The short path that proves leaf number `index` is in the tree."""
-    levels = _levels(leaves)
-    if not 0 <= index < len(leaves):
+def generate_merkle_proof(leaf_hashes: List[str], index: int) -> List[Dict[str, str]]:
+    """Sibling hashes from the leaf up to the root, following the leaf's
+    position as the levels shrink."""
+    if not leaf_hashes:
+        raise ValueError("Cannot build Merkle proof from empty list")
+    if not 0 <= index < len(leaf_hashes):
         raise IndexError("leaf index out of range")
+    nodes = [_leaf_node(x) for x in leaf_hashes]
     path = []
-    for level in levels[:-1]:
-        sibling = index ^ 1
-        side = "left" if sibling < index else "right"
-        path.append({"side": side, "hash": level[sibling].hex()})
+    while len(nodes) > 1:
+        last_unpaired = len(nodes) % 2 == 1 and index == len(nodes) - 1
+        if not last_unpaired:
+            if index % 2 == 0:
+                path.append({"position": "right", "hash": nodes[index + 1].hex()})
+            else:
+                path.append({"position": "left", "hash": nodes[index - 1].hex()})
+        nxt = [_join(nodes[i], nodes[i + 1]) for i in range(0, len(nodes) - 1, 2)]
+        if len(nodes) % 2 == 1:
+            nxt.append(nodes[-1])
         index //= 2
+        nodes = nxt
     return path
 
 
-def verify_proof(leaf: str, proof: List[Dict[str, str]], root_hex: str) -> bool:
-    """True if `leaf` plus its `proof` rebuilds exactly `root_hex`."""
-    h = leaf_hash(leaf)
-    for step in proof:
+def verify_merkle_proof(leaf_hash: str, path: List[Dict[str, str]], root_hex: str) -> bool:
+    """True only if leaf_hash plus path rebuilds root_hex. root_hex must come
+    from a source the checker trusts, such as the stamped root.txt, never
+    from the proof file itself."""
+    node = _leaf_node(leaf_hash)
+    for step in path:
         sib = bytes.fromhex(step["hash"])
-        h = _h(sib + h) if step["side"] == "left" else _h(h + sib)
-    return h.hex() == root_hex.lower()
+        node = _join(sib, node) if step["position"] == "left" else _join(node, sib)
+    return node.hex() == root_hex.strip().lower()

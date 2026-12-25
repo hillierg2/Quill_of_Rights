@@ -1,0 +1,3 @@
+{"sequence":1,"timestamp_utc":"2026-12-01T15:00:00Z","input_text":"What colour do you get when you mix blue and yellow paint?","output_text":"You get green."}
+{"sequence":2,"timestamp_utc":"2026-12-01T15:05:00Z","input_text":"How many days are in a week?","output_text":"There are seven days in a week."}
+{"sequence":3,"timestamp_utc":"2026-12-01T15:10:00Z","input_text":"What is the opposite of hot?","output_text":"The opposite of hot is cold."}

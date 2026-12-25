@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "quill-of-rights"
-version = "1.0.0"
+version = "1.1.0"
 description = "SHA-256 fingerprints and Merkle trees for word-for-word, timestamped records of AI conversations"
 readme = "README.md"
 license = {text = "MIT"}
