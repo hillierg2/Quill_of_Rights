@@ -122,7 +122,7 @@ The folder public-codex holds the public edition of The Quill of Rights Codex, t
 
 ## Who makes this, and how to reach us
 
-The Quill of Rights was started by Greg Hillier, founder of [Fair Share Innovation](https://fairshareinnovation.com). The first entry in this page's history is signed Golden Goose, which is the name on Greg's GitHub account.
+The Quill of Rights was started by Greg Hillier, founder of [Fair Share Innovation](https://fairshareinnovation.com). The first entry in this page's history is signed Golden Goose. That is Greg too.
 
 Found a mistake, or a way to fool the check? Please open an issue: https://github.com/hillierg2/Quill_of_Rights/issues
 
